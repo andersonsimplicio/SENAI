@@ -29,6 +29,11 @@ Bem-vindo ao repositório da disciplina. Para acessar os arquivos de aula, asset
 ### Planejamento e Produção de Elementos Multimídia de Jogos Digitais
 [![Fundamentos de Programação de Jogos Digitais](https://img.shields.io/badge/Acessar%20Google%20Drive-EA4335?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1D1N51nOZOYC2QYwCkNzv5W9L00sfVthD?usp=sharing)
 
+
+### Testes em Jogos Digitais
+[![Fundamentos de Programação de Jogos Digitais](https://img.shields.io/badge/Acessar%20Google%20Drive-EA4335?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1Oc8zl67xlVgXO36b9BJ6RVoXo8o0CtWP?usp=drive_link)
+
+
 # Computação Gráfica
 ## 📂 Material de Apoio - Curso Técnico
 
